@@ -16,7 +16,9 @@ updates:
       - dependency-name: eslint
         versions:
           - ">= 10"
+    # `allow` is an allowlist: anything not matched here is never updated.
     allow:
+      - dependency-type: "production"
       - dependency-type: "development"
         update-types:
           # Let's ignore "semver-patch" releases for dev dependencies to reduce
