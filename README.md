@@ -1,6 +1,6 @@
 # eslint-plugin-amo
 
-[![CircleCI](https://circleci.com/gh/mozilla/eslint-plugin-amo.svg?style=svg)](https://circleci.com/gh/mozilla/eslint-plugin-amo) [![npm version](https://badge.fury.io/js/eslint-plugin-amo.svg)](https://badge.fury.io/js/eslint-plugin-amo)
+[![npm version](https://badge.fury.io/js/eslint-plugin-amo.svg)](https://badge.fury.io/js/eslint-plugin-amo)
 
 ESLint plugin for [AMO](https://wiki.mozilla.org/AMO).
 
